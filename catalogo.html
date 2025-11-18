@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Catálogo - UTP Marketplace</title>
+
+        <link rel="stylesheet" href="css/index.css">
+</head>
+<body class="bg-gray-100">
+
+<!-- NAVBAR -->
+<header class="bg-white sombra-suave">
+    <div class="contenedor flex items-center justify-between py-4">
+
+        <a href="index.html" class="text-2xl font-bold texto-rojo">UTP Marketplace</a>
+
+        <nav class="hidden md:flex gap-8 text-gray-700 font-medium">
+            <a href="index.html" class="hover:text-red-600">Inicio</a>
+            <a href="catalogo.html" class="hover:text-red-600">Catálogo</a>
+            <a href="producto.html" class="hover:text-red-600">Producto</a>
+            <a href="contacto.html" class="hover:text-red-600">Contacto</a>
+        </nav>
+
+        <button class="md:hidden text-3xl" onclick="toggleMenu()">☰</button>
+    </div>
+
+    <div id="menu-movil" class="md:hidden hidden bg-white px-6 pb-4">
+        <a href="index.html" class="block py-2 border-b">Inicio</a>
+        <a href="catalogo.html" class="block py-2 border-b">Catálogo</a>
+        <a href="producto.html" class="block py-2 border-b">Producto</a>
+        <a href="contacto.html" class="block py-2 border-b">Contacto</a>
+    </div>
+</header>
+
+<!-- CATÁLOGO -->
+<section class="contenedor mt-10">
+    <h2 class="titulo-seccion">Catálogo de Libros</h2>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6 mt-6">
+
+        <div class="tarjeta-producto">
+            <img src="imagenes/libro1.jpg" class="imagen-producto">
+            <div class="info-producto">
+                <h3 class="titulo-producto">Álgebra Lineal</h3>
+                <p class="carrera">Ingeniería</p>
+                <p class="precio">S/ 35</p>
+                <a href="producto.html" class="texto-rojo hover:underline">Ver detalles</a>
+            </div>
+        </div>
+
+        <div class="tarjeta-producto">
+            <img src="imagenes/libro2.jpg" class="imagen-producto">
+            <div class="info-producto">
+                <h3 class="titulo-producto">Fundamentos de Programación</h3>
+                <p class="carrera">Ingeniería</p>
+                <p class="precio">S/ 50</p>
+                <a href="producto.html" class="texto-rojo hover:underline">Ver detalles</a>
+            </div>
+        </div>
+
+        <div class="tarjeta-producto">
+            <img src="imagenes/libro3.jpg" class="imagen-producto">
+            <div class="info-producto">
+                <h3 class="titulo-producto">Contabilidad Básica</h3>
+                <p class="carrera">Administración</p>
+                <p class="precio">S/ 30</p>
+                <a href="producto.html" class="texto-rojo hover:underline">Ver detalles</a>
+            </div>
+        </div>
+
+        <div class="tarjeta-producto">
+            <img src="imagenes/libro4.jpg" class="imagen-producto">
+            <div class="info-producto">
+                <h3 class="titulo-producto">Comunicación y Redacción</h3>
+                <p class="carrera">Comunicaciones</p>
+                <p class="precio">S/ 25</p>
+                <a href="producto.html" class="texto-rojo hover:underline">Ver detalles</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+</body>
+</html>

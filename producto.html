@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Detalle de Producto - UTP Marketplace</title>
+
+        <link rel="stylesheet" href="css/index.css">
+</head>
+<body class="bg-gray-100">
+
+<!-- NAVBAR -->
+<header class="bg-white sombra-suave">
+    <div class="contenedor flex items-center justify-between py-4">
+
+        <a href="index.html" class="text-2xl font-bold texto-rojo">UTP Marketplace</a>
+
+        <nav class="hidden md:flex gap-8 text-gray-700 font-medium">
+            <a href="index.html" class="hover:text-red-600">Inicio</a>
+            <a href="catalogo.html" class="hover:text-red-600">Catálogo</a>
+            <a href="producto.html" class="hover:text-red-600">Producto</a>
+            <a href="contacto.html" class="hover:text-red-600">Contacto</a>
+        </nav>
+
+        <button class="md:hidden text-3xl" onclick="toggleMenu()">☰</button>
+    </div>
+
+    <div id="menu-movil" class="md:hidden hidden bg-white px-6 pb-4">
+        <a href="index.html" class="block py-2 border-b">Inicio</a>
+        <a href="catalogo.html" class="block py-2 border-b">Catálogo</a>
+        <a href="producto.html" class="block py-2 border-b">Producto</a>
+        <a href="contacto.html" class="block py-2 border-b">Contacto</a>
+    </div>
+</header>
+
+
+<!-- DETALLE DEL PRODUCTO -->
+<section class="contenedor mt-10 bg-white p-6 rounded-lg sombra-suave">
+
+    <div class="md:flex gap-8">
+
+        <div class="md:w-1/3">
+            <img src="imagenes/libro1.jpg" class="w-full rounded-lg">
+        </div>
+
+        <div class="md:w-2/3">
+
+            <h2 class="text-3xl font-bold">Álgebra Lineal - Apuntes UTP</h2>
+            <p class="mt-2 text-gray-600">Carrera: Ingeniería</p>
+            <p class="mt-1 text-gray-600">Ciclo sugerido: 3° ciclo</p>
+
+            <p class="precio mt-4">S/ 35</p>
+
+            <p class="mt-6">
+                Libro en excelente estado, útil para cursos de matemáticas, álgebra y cálculo.
+            </p>
+
+            <button class="mt-6 px-5 py-2 bg-red-600 text-white rounded-lg hover:bg-red-700">
+                Agregar al Carrito 🛒
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+</body>
+</html>
